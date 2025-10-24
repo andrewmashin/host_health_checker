@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "host_health_checker": {
+      "commandName": "Project",
+      "commandLineArgs": "d:\\Snoonu\\appconfig\\hosts.txt\r\nd:\\Snoonu\\appconfig\\healthcheck_results.csv"
+    }
+  }
+}
